@@ -4,7 +4,6 @@ var SITE = {
   whatsapp: "919669481859",
   phoneDisplay: "+91 96694 81859",            // country code + number, digits only
   location: "Online across India · Home visits in Gurugram",
-  bookingUrl: "",                      // paste Topmate link here, e.g. "https://topmate.io/palak"
   web3formsKey: ""                     // paste the Web3Forms access key here (optional, see notes)
 };
 
@@ -20,7 +19,6 @@ var SITE = {
  $("[data-email]").forEach(function(a){a.href="mailto:"+SITE.email;if(!a.children.length&&!a.textContent)a.textContent=SITE.email});
  $("[data-email-txt]").forEach(function(s){s.textContent=SITE.email});
  $("[data-location]").forEach(function(s){s.textContent=SITE.location});
- if(SITE.bookingUrl)$("[data-book]").forEach(function(a){a.href=SITE.bookingUrl;a.target="_blank";a.rel="noopener"});
  var yr=document.getElementById("yr");if(yr)yr.textContent=new Date().getFullYear();
 
  // forms -> FormSubmit
