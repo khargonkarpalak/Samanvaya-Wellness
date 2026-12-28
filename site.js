@@ -3,7 +3,7 @@ var SITE = {
   email: "khargonkarpalak@gmail.com",     // form messages are delivered here
   whatsapp: "919669481859",
   phoneDisplay: "+91 96694 81859",            // country code + number, digits only
-  location: "Gurugram, India · Online across India",
+  location: "Online across India · Home visits in Gurugram",
   bookingUrl: "",                      // paste Topmate link here, e.g. "https://topmate.io/palak"
   web3formsKey: ""                     // paste the Web3Forms access key here (optional, see notes)
 };
