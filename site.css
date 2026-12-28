@@ -197,7 +197,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:9px}
 .mosaic4{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;background:none}
 .mosaic4 .ph{border-radius:14px}
 /* Palak photo + consultation banner */
-.ph.palak{background-image:url(images/palak-consultation.jpg);background-position:center top}
+.ph.palak{background-image:url(images/palak-clinic.jpg);background-position:center}
 .docban{background:var(--deep);padding:0;overflow:hidden}
 .docban .in{display:grid;grid-template-columns:1.1fr .9fr;max-width:var(--max);margin:0 auto;padding:0 24px;gap:48px;align-items:center}
 .docban h1{color:#fff;font-size:clamp(2.4rem,4.8vw,3.9rem)}.docban p{color:#DCE6DA}.docban .eyebrow{color:var(--gold-soft)}
