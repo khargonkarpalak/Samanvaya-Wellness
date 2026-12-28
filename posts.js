@@ -8,6 +8,54 @@
 */
 var POSTS = [
   {
+    "file": "sujok-therapy.html",
+    "category": "Wellness Articles",
+    "title": "Sujok Therapy: What It Is, How It Works and Whether It Helps",
+    "date": "2026-12-28",
+    "cover": "https://images.unsplash.com/photo-1611073615830-9f76902c10fe?auto=format&fit=crop&w=800&q=70",
+    "summary": "Seeds, rings, colours and hand points explained, with an honest look at what the trials found."
+  },
+  {
+    "file": "pcod-diet-chart-indian-food.html",
+    "category": "Healthy Living Guides",
+    "title": "PCOD Diet Chart: How to Build One from Everyday Indian Food",
+    "date": "2026-12-28",
+    "cover": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=70",
+    "summary": "No imported superfoods and no banned roti. A simple way to plan breakfast, lunch, snacks and dinner."
+  },
+  {
+    "file": "yoga-for-cervical-spondylosis-neck-pain.html",
+    "category": "Healthy Living Guides",
+    "title": "Yoga for Cervical Spondylosis and Neck Pain: A Safe Way to Start",
+    "date": "2026-12-28",
+    "cover": "https://images.unsplash.com/photo-1701826510629-051bb954fb8f?auto=format&fit=crop&w=800&q=70",
+    "summary": "Gentle movements to begin with, poses to skip, and the signs that need a doctor today."
+  },
+  {
+    "file": "bhramari-pranayama-benefits.html",
+    "category": "Wellness Tips",
+    "title": "Bhramari Pranayama: Benefits, Steps and Who Should Avoid It",
+    "date": "2026-12-28",
+    "cover": "https://images.unsplash.com/photo-1775133262728-df7a4db3f248?auto=format&fit=crop&w=800&q=70",
+    "summary": "How to do humming bee breath properly, what small studies have found, and simple precautions."
+  },
+  {
+    "file": "mud-therapy-benefits.html",
+    "category": "Wellness Articles",
+    "title": "Mud Therapy: Benefits, Types and What to Expect",
+    "date": "2026-12-28",
+    "cover": "https://images.unsplash.com/photo-1664549761426-6a1cb1032854?auto=format&fit=crop&w=800&q=70",
+    "summary": "Mud packs and mud baths explained, where the evidence is good, and where the claims go too far."
+  },
+  {
+    "file": "hip-bath-benefits.html",
+    "category": "Wellness Articles",
+    "title": "Hip Bath in Naturopathy: Benefits, Types and Precautions",
+    "date": "2026-12-28",
+    "cover": "https://images.unsplash.com/photo-1604478578618-57d582bfb230?auto=format&fit=crop&w=800&q=70",
+    "summary": "Cold, warm or alternate? What a hip bath is used for, what the evidence shows and who should not try it."
+  },
+  {
     "file": "what-is-naturopathy.html",
     "category": "Wellness Articles",
     "title": "What Is Naturopathy, and What Does a BNYS Doctor Do?",
