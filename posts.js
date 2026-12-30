@@ -10,74 +10,74 @@ var POSTS = [
   {
     "file": "sujok-therapy.html",
     "category": "Wellness Articles",
-    "title": "Sujok Therapy: What It Is, How It Works and Whether It Helps",
+    "title": "Sujok Therapy: Points Chart, Uses, Side Effects and Evidence",
     "date": "2026-12-28",
     "cover": "https://images.unsplash.com/photo-1611073615830-9f76902c10fe?auto=format&fit=crop&w=800&q=70",
-    "summary": "Seeds, rings, colours and hand points explained, with an honest look at what the trials found."
+    "summary": "A simple Sujok points chart for the hand, how seeds and rings are used, and an honest look at the trials."
   },
   {
     "file": "pcod-diet-chart-indian-food.html",
     "category": "Healthy Living Guides",
-    "title": "PCOD Diet Chart: How to Build One from Everyday Indian Food",
-    "date": "2026-12-28",
+    "title": "PCOD Diet Chart: A 7-Day Plan with Everyday Indian Food",
+    "date": "2026-12-30",
     "cover": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=70",
-    "summary": "No imported superfoods and no banned roti. A simple way to plan breakfast, lunch, snacks and dinner."
+    "summary": "A full week of normal home food, a simple food list, and honest answers on weight loss, rice, milk and seeds."
   },
   {
     "file": "yoga-for-cervical-spondylosis-neck-pain.html",
     "category": "Healthy Living Guides",
-    "title": "Yoga for Cervical Spondylosis and Neck Pain: A Safe Way to Start",
-    "date": "2026-12-28",
+    "title": "Yoga for Cervical Pain and Spondylosis: Safe Exercises to Start",
+    "date": "2026-12-24",
     "cover": "https://images.unsplash.com/photo-1701826510629-051bb954fb8f?auto=format&fit=crop&w=800&q=70",
-    "summary": "Gentle movements to begin with, poses to skip, and the signs that need a doctor today."
+    "summary": "A gentle five-minute routine, how to sleep with cervical pain, poses to skip, and when to see a doctor."
   },
   {
     "file": "bhramari-pranayama-benefits.html",
     "category": "Wellness Tips",
-    "title": "Bhramari Pranayama: Benefits, Steps and Who Should Avoid It",
-    "date": "2026-12-28",
+    "title": "Bhramari Pranayama: Benefits, Steps and Side Effects",
+    "date": "2026-12-26",
     "cover": "https://images.unsplash.com/photo-1775133262728-df7a4db3f248?auto=format&fit=crop&w=800&q=70",
-    "summary": "How to do humming bee breath properly, what small studies have found, and simple precautions."
+    "summary": "How to do bee breath step by step, what it does to the heart and brain, and who should be careful."
   },
   {
     "file": "mud-therapy-benefits.html",
     "category": "Wellness Articles",
-    "title": "Mud Therapy: Benefits, Types and What to Expect",
-    "date": "2026-12-28",
+    "title": "Mud Therapy in Naturopathy: Benefits, Types and Procedure",
+    "date": "2026-12-18",
     "cover": "https://images.unsplash.com/photo-1664549761426-6a1cb1032854?auto=format&fit=crop&w=800&q=70",
-    "summary": "Mud packs and mud baths explained, where the evidence is good, and where the claims go too far."
+    "summary": "Mud packs and mud baths step by step, where the evidence is good, and where the claims go too far."
   },
   {
     "file": "hip-bath-benefits.html",
     "category": "Wellness Articles",
-    "title": "Hip Bath in Naturopathy: Benefits, Types and Precautions",
-    "date": "2026-12-28",
+    "title": "Hip Bath in Naturopathy: Benefits, Procedure and Precautions",
+    "date": "2026-12-16",
     "cover": "https://images.unsplash.com/photo-1604478578618-57d582bfb230?auto=format&fit=crop&w=800&q=70",
-    "summary": "Cold, warm or alternate? What a hip bath is used for, what the evidence shows and who should not try it."
+    "summary": "Cold, warm or alternate? How to take a hip bath or sitz bath, what it helps with and who should not try it."
   },
   {
     "file": "what-is-naturopathy.html",
     "category": "Wellness Articles",
-    "title": "What Is Naturopathy, and What Does a BNYS Doctor Do?",
-    "date": "2026-12-28",
+    "title": "What Is Naturopathy? Meaning, Treatments and BNYS Doctors",
+    "date": "2026-12-14",
     "cover": "https://images.unsplash.com/photo-1577117633143-a2437fb9bdda?auto=format&fit=crop&w=800&q=70",
-    "summary": "More than home remedies: the therapies, the five and a half year degree, and when naturopathy is not the right first step."
+    "summary": "What naturopathy means, what treatment looks like, how it differs from Ayurveda and homeopathy, and its limits."
   },
   {
     "file": "pcos-is-now-pmos.html",
     "category": "Health Awareness",
-    "title": "PCOS Is Now Called PMOS: What Changed and What Helps",
-    "date": "2026-12-28",
+    "title": "PMOS Full Form and Meaning: Why PCOS Got a New Name",
+    "date": "2026-12-20",
     "cover": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70",
-    "summary": "Why the name changed in 2026, what it says about the condition, and the lifestyle steps that guidelines support."
+    "summary": "What PMOS stands for, how it relates to PCOD and PCOS, how it is diagnosed, and whether it can be cured."
   },
   {
     "file": "yoga-for-lower-back-pain.html",
     "category": "Healthy Living Guides",
-    "title": "Yoga for Lower Back Pain: What the Research Really Says",
-    "date": "2026-12-28",
+    "title": "Yoga for Lower Back Pain: 7 Gentle Poses and What Research Says",
+    "date": "2026-12-22",
     "cover": "https://images.unsplash.com/photo-1588286840104-8957b019727f?auto=format&fit=crop&w=800&q=70",
-    "summary": "An honest look at 21 trials, who yoga may suit, and the warning signs that need a doctor first."
+    "summary": "Seven beginner poses with clear steps, how to sleep with back pain, and what 21 trials really found."
   }
 ];
 
